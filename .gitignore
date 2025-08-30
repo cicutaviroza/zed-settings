@@ -1,0 +1,7 @@
+conversations/
+embeddings/
+keymap.json/
+keymap_backup.json/
+prompts/
+settings_backup.json/
+themes
